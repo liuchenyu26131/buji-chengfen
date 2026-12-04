@@ -347,6 +347,11 @@
       "label": "MSM",
       "keywords": ["MSM", "二甲基砜", "Methylsulfonylmethane"],
       "products": ["P127"]
+    },
+    "hyaluronic": {
+      "label": "透明质酸钠",
+      "keywords": ["透明质酸", "玻尿酸"],
+      "products": ["P103", "P130"]
     }
   }
 }

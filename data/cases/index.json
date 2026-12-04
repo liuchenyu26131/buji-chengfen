@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-02T15:16:39+08:00",
+ "builtAt": "2026-12-04T21:04:00+08:00",
  "sourceCommit": "991cbe1",
  "sourceRecords": 2499,
  "eligibleRecords": 2496,
@@ -70,7 +70,8 @@
   "sea_salt": 20,
   "ps": 1,
   "digestive_enzyme": 9,
-  "msm": 0
+  "msm": 0,
+  "hyaluronic": 1
  },
  "products": {
   "P001": {
@@ -632,6 +633,16 @@
    "count": 9,
    "file": "P121.json",
    "family": "消化酶"
+  },
+  "P103": {
+   "count": 1,
+   "file": "P103.json",
+   "family": "透明质酸钠"
+  },
+  "P130": {
+   "count": 1,
+   "file": "P130.json",
+   "family": "透明质酸钠"
   }
  },
  "disclaimer": "群友个案体验，不等同于疗效结论；请勿据此自行诊断或调整治疗。"
