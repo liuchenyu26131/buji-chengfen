@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-04T21:04:00+08:00",
+ "builtAt": "2026-12-04T23:05:23+08:00",
  "sourceCommit": "991cbe1",
  "sourceRecords": 2499,
  "eligibleRecords": 2496,
@@ -71,7 +71,8 @@
   "ps": 1,
   "digestive_enzyme": 9,
   "msm": 0,
-  "hyaluronic": 1
+  "hyaluronic": 1,
+  "l_carnosine": 0
  },
  "products": {
   "P001": {
