@@ -51,10 +51,17 @@ PRODUCT_PACKS = {
 
 
 def inline(s):
-    """行内 markdown：加粗、行内代码，并转义 HTML。"""
+    """行内 markdown：加粗、行内代码、链接，并转义 HTML。"""
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
+    # 官方资料链接：[标题](https://…) → 可点击链接；只放行 http/https
+    s = re.sub(
+        r"\[([^\]\n]+)\]\((https?://[^\s)]+)\)",
+        lambda m: ('<a href="' + m.group(2).replace('"', '%22') +
+                   '" target="_blank" rel="noopener noreferrer">' + m.group(1) + '</a>'),
+        s,
+    )
     return s
 
 
