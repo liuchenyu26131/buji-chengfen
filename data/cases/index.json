@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-13T19:33:21+08:00",
+ "builtAt": "2026-12-13T23:17:29+08:00",
  "sourceCommit": "991cbe1",
  "sourceRecords": 2499,
  "eligibleRecords": 2496,
@@ -388,6 +388,11 @@
   "P133": {
    "count": 23,
    "file": "P133.json",
+   "family": "甘氨酸镁"
+  },
+  "P134": {
+   "count": 23,
+   "file": "P134.json",
    "family": "甘氨酸镁"
   },
   "P066": {
